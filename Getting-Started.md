@@ -8,7 +8,9 @@ Now open the manage from *Window/Frontier Data Editors/Manager*. Here you will f
 1. The editor loads scriptable objects using `AssetDatabase.LoadAssetAtPath<T>(string assetPath)`, and therefore any change made to the Database path in the manager should be relative to the project folder.
 2. The scriptable objects (both in-game and when being initialised in the editor) deserialise .json files using `        File.CreateText(Application.dataPath + PlayerPrefs.GetString(...));` (et cetera). Therefore, any changes made to the JSON path in the manager should be relative to the *assets* folder, and must included a forward slash '/'.
 
-When you first open the Manager, click 'Create' next to each line. This will populate the folders made during initialisation with the required databases and .json files. **You must create and initialise all databases for this plugin to work, as all but three of them interconnect with each other**. I do not intend to change this in the future.
+When you first open the Manager, click 'Create' next to each line. This will populate the folders made during initialisation with the required databases and .json files. **You must create and initialise all databases for this plugin to work, as all but three of them interconnect with each other**. I do not intend to change this in the future. Below is image showing databases (y-axis) vs. their dependencies (x-axis):
+
+![](https://imgur.com/a/z1G6cMt)
 
 Lastly, you should find that all of the previously-locked selections under Window/Frontier Data Editors are now available. Click each one in turn to initialise the corresponding database. Some of the database windows will not stay open until their dependencies have also been initialised - this is intended. You can track which databases have been initialised in the manager. When all databases have been initialised, the plugin is ready to be used.
 
