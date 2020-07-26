@@ -10,7 +10,7 @@ Now open the manage from *Window/Frontier Data Editors/Manager*. Here you will f
 
 When you first open the Manager, click 'Create' next to each line. This will populate the folders made during initialisation with the required databases and .json files. **You must create and initialise all databases for this plugin to work, as all but three of them interconnect with each other**. I do not intend to change this in the future. Below is image showing databases (y-axis) vs. their dependencies (x-axis):
 
-![](https://imgur.com/a/z1G6cMt)
+![](https://i.imgur.com/h6FPhZq.png)
 
 Lastly, you should find that all of the previously-locked selections under Window/Frontier Data Editors are now available. Click each one in turn to initialise the corresponding database. Some of the database windows will not stay open until their dependencies have also been initialised - this is intended. You can track which databases have been initialised in the manager. When all databases have been initialised, the plugin is ready to be used.
 
