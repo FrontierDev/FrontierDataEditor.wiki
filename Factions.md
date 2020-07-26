@@ -11,14 +11,11 @@ A **faction** is a group of NPCs that behave in a set way towards the player cha
 
 `int` **FactionMaxStanding** - use this to set a limit on how many points (reputation, standing, favour etc.) you players and NPCs to have with this faction.
 
-`Texture2D` **FactionIcon** - must be a .png file.
+`Texture2D` **FactionIcon** - must be a .png file. Use `.GetIcon();` to obtain this.
 
 `string` **FactionDescPath** - the path of a text file containing a longer, more verbose description of the faction and it's background.
 
 `List<FactionFlag>` **FactionFlags** - a list of Faction Flags that have been added to this faction, which you can use to control how they are used.
-
-### Methods
-Use .GetIcon() to get the faction icon in your own code.
 
 ### Faction Flags
 `public enum FactionFlag {
