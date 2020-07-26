@@ -2,9 +2,13 @@ A **quest stage** can consist of one or many objectives that must be completed i
 
 ### Properties
 `string` **stageName**
+
 `int` **stageID**
+
 `string` **stageDescription** - text to summarise the stage of the quest that the player is on.
+
 `List<QuestReward>` **stageRewards** - a list of rewards that the completion of this stage gives. Might not necessarily be a reward, but can also be something that an NPC gives to the player to continue the quest with.
+
 `List<QuestObjective>` **stageObjectives** - a list of objectives that the player must complete in order to advance on to the subsequent stage of the quest.
 
 ### Quest Rewards
