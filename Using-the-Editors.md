@@ -2,7 +2,7 @@ There are countless ways you can make any type of game. The purpose of the Front
 
 The purpose of this implementation guide is to explain my logic and reasoning behind that data structures in the plugin, which I first built in order to suit my own needs and then later refactored for the purpose of extensibility and general purpose usage. I will attempt to describe some of the ways that you can use the plugin's databases and editors to achieve some common features of (primarily) RPGs, as well as how they might be useful in other genres of games. I will do so in a chronological fashion.
 
-**Contents**
+### Contents
 > * [Initialisation](https://github.com/FrontierDev/FrontierDataEditor/wiki/Getting-started)
 > * [Slots and Stats](https://github.com/FrontierDev/FrontierDataEditor/wiki/Using-the-Editors/_edit#behind-the-scenes-slots-and-stats)
 > * [Skills](https://github.com/FrontierDev/FrontierDataEditor/wiki/Using-the-Editors/_edit#implementing-skills)
