@@ -8,7 +8,7 @@ A **perk** can be thought of as a collection of passive effects (auras) and usab
 
 `string` **PerkDesc** - a short description of the perk
 
-`Texture2D` **PerkIcon** - Use .getIcon(); to obtain this icon.
+`Texture2D` **PerkIcon** - Use `.getIcon();` to obtain this icon.
 
 `int` **PerkUnlockLevel** - the level at which this perk is unlocked.
 
