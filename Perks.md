@@ -8,7 +8,7 @@ A **perk** can be thought of as a collection of passive effects (auras) and usab
 
 `string` **PerkDesc** - a short description of the perk
 
-`Texture2D` **PerkIcon**
+`Texture2D` **PerkIcon** - Use .getIcon(); to obtain this icon.
 
 `int` **PerkUnlockLevel** - the level at which this perk is unlocked.
 
@@ -16,5 +16,3 @@ A **perk** can be thought of as a collection of passive effects (auras) and usab
 
 `List<int>` **PerkSpells** - a list of spells that this perk teaches or allows to be taught when the player has obtained it.
 
-### Methods
-Use .GetIcon() to get the aura icon in your own code.
