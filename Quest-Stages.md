@@ -1,4 +1,4 @@
-A **quest stage** can consist of one or many objectives that must be completed in order to advance. The completion of a quest stage might yield a reward in itself.
+A **quest stage** can consist of one or many objectives that must be completed in order to advance. The completion of a quest stage might yield a reward in itself. A [Quest](https://github.com/FrontierDev/FrontierDataEditor/wiki/Quests) may contain one or multiple stages.
 
 ### Properties
 `string` **stageName**
