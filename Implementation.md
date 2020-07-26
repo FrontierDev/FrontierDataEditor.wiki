@@ -9,3 +9,5 @@ See [Getting Started](https://github.com/FrontierDev/FrontierDataEditor/wiki/Get
 [Item Slots](https://github.com/FrontierDev/FrontierDataEditor/wiki/Item-Slots) and [Stats](https://github.com/FrontierDev/FrontierDataEditor/wiki/Stats) are what they are. They are slots that items can be placed in and they are stats (*alt.* attributes, ability scores, etc.) that define a character's power, and which general increase as the game progresses. The first thing you will want to do is to set these up. As a general rule of thumb, it is always best to avoid taking things away after you have added them. 
 
 ...
+
+![](https://i.imgur.com/iGRxvxS.png)
