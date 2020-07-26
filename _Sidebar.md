@@ -1,6 +1,6 @@
 ### [Getting Started](https://github.com/FrontierDev/FrontierDataEditor/wiki/Getting-Started)
 
-### [Implementation](https://github.com/FrontierDev/FrontierDataEditor/wiki/Implementation)
+### [Implementation](https://github.com/FrontierDev/FrontierDataEditor/wiki/Using-the-Editors)
 
 ### Documentation
 > [**Auras**](https://github.com/FrontierDev/FrontierDataEditor/wiki/Auras)
