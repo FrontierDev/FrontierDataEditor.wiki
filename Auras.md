@@ -15,9 +15,9 @@ An **Aura** is an effect that can be applied to player and non-player characters
 
 `float **AuraInterval** - only usable with the 'Has_Interval' flag.
 
-`float` **AuraChance ** - value from 0 to 1 inclusive. Only usable with the 'Has_Chance' flag.
+`float` **AuraChance** - value from 0 to 1 inclusive. Only usable with the 'Has_Chance' flag.
 
-`string` **AuraEffectName ** - if AuraEffectType is equal to .Skill or .Stat, this property defines the name of the skill to be affected. Case Sensitive.
+`string` **AuraEffectName** - if AuraEffectType is equal to .Skill or .Stat, this property defines the name of the skill to be affected. Case Sensitive.
 
 `Texture2D` **AuraIcon**
 
