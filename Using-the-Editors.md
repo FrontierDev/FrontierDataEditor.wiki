@@ -8,6 +8,10 @@ See [Getting Started](https://github.com/FrontierDev/FrontierDataEditor/wiki/Get
 ### Behind the Scenes: Slots and Stats
 [Item Slots](https://github.com/FrontierDev/FrontierDataEditor/wiki/Item-Slots) and [Stats](https://github.com/FrontierDev/FrontierDataEditor/wiki/Stats) are what they are. They are slots that items can be placed in and they are stats (*alt.* attributes, ability scores, etc.) that define a character's power, and which general increase as the game progresses. The first thing you will want to do is to set these up. As a general rule of thumb, it is always best to avoid taking things away after you have added them. 
 
-...
+In this example, I begin by creating six primary stats in the Stat Editor: constitution, dexterity, strength, intelligence, wisdom and charisma. I ensure that each stat can take a value from 0 to `int.MaxValue`. I then ascribe it two 'Flags': the `Item` flag will allow me to add this Stat to any item in the game (it will not show up as an option in the Item Editor if I do not add this flag). The second flag, `Primary`, will be used in the player's profile window later.
 
 ![](https://i.imgur.com/iGRxvxS.png)
+
+Next, I head to the Item Slot Editor. Here, I create a total of 8 item slots to begin work on. 5 of them are given the category 'Armour', 2 of them are given the category 'Weapon', and 1 is given the category 'Accessory'.
+
+![](https://i.imgur.com/Ig8XMJl.png)
