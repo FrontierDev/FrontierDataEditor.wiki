@@ -1,3 +1,5 @@
+### [Getting Started](https://github.com/FrontierDev/FrontierDataEditor/wiki/Getting-Started)
+
 [**Auras**](https://github.com/FrontierDev/FrontierDataEditor/wiki/Auras)
 
 [**Factions**](https://github.com/FrontierDev/FrontierDataEditor/wiki/Factions)
