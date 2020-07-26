@@ -4,8 +4,8 @@ The purpose of this implementation guide is to explain my logic and reasoning be
 
 ### Contents
 > * [Initialisation](https://github.com/FrontierDev/FrontierDataEditor/wiki/Getting-started)
-> * [Slots and Stats](https://github.com/FrontierDev/FrontierDataEditor/wiki/Using-the-Editors/_edit#behind-the-scenes-slots-and-stats)
-> * [Skills](https://github.com/FrontierDev/FrontierDataEditor/wiki/Using-the-Editors/_edit#implementing-skills)
+> * [Slots and Stats](https://github.com/FrontierDev/FrontierDataEditor/wiki/Using-the-Editors/#behind-the-scenes-slots-and-stats)
+> * [Skills](https://github.com/FrontierDev/FrontierDataEditor/wiki/Using-the-Editors/#implementing-skills)
 
 ### Initialisation
 See [Getting Started](https://github.com/FrontierDev/FrontierDataEditor/wiki/Getting-Started)
