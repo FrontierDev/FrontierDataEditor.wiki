@@ -12,6 +12,29 @@ In this example, I begin by creating six primary stats in the Stat Editor: const
 
 ![](https://i.imgur.com/iGRxvxS.png)
 
-Next, I head to the Item Slot Editor. Here, I create a total of 8 item slots to begin work on. 5 of them are given the category 'Armour', 2 of them are given the category 'Weapon', and 1 is given the category 'Accessory'.
+Next, I head to the Item Slot Editor. Here, I create a total of 8 item slots to begin work on. 5 of them are given the category `Armour`, 2 of them are given the category `Weapon`, and 1 is given the category `Accessory`. These are the item slots that all players and NPCs in the game will have access to, and are now automatically included in all NPCs I make in the future.
 
 ![](https://i.imgur.com/Ig8XMJl.png)
+
+### Implementing Skills
+Now comes an important choice: how do I want skills to function in my game? In this plugin, each `Skill` has a list of `SkillSpecs` (short for 'Skill Specialisations'). Take the example of a skill that describes how well your character uses weapons, and let's call it 'Weapon Mastery'; it should be expected that the more the character uses, e.g., a mace, the better they become at using maces, but their proficiency with swords will be lesser. The Weapon Mastery skill, therefore, will have at least two specialisations: 'Swords' and 'Maces'.
+
+![](https://i.imgur.com/CNihJ72.png)
+
+Suppose, however, that you don't want to take this approach. What happens if I want to take a much more generalised approach, involving the idea of 'classes' in a D&D style? In this alternative, I can instead make a skill simply named 'Class', and then make specialisations based off of these more traditional RPG classes:
+
+![](https://i.imgur.com/kcUPG5E.png)
+
+In both cases, I will need to make Perks for each skill specialisation which define the rewards the player will receive for levelling up each specialisation. Since I do not have any spells to add (yet) I will be implementing some basic passive effects that can be unlocked, and this means I will need to create some auras to tell the game what bonuses to apply to the character. I begin by creating a simple aura that will increase the Strength stat that I created earlier by 5 points, and give it the `Invisible` flag so that the game will not display the aura's icon anywhere.
+
+![](https://i.imgur.com/dQcaV5z.png)
+
+Back in the Perks window, the new Aura that I have created now appeared. I add it to a new perk called 'Weapon Mastery I' and set it to be unlocked at Level 5. Back in the Skill window, I can now click open up any specialisation and find the perk Weapon Mastery I available, and I can now add it to any skill specialisation of my choosing. I go ahead an add it to the Mace specialisation and to the Fighter class, which will both unlock the permanent +5 Strength bonus at level 5.
+
+![](https://i.imgur.com/eA4Bo3z.png)
+
+![](https://i.imgur.com/KzYU98Q.png)
+
+This process can be repeated for more auras, more perks, and spells as well. In this way, I can construct any skill system I want; for instance, I could have chosen some system between the two I have shown here. Suppose that I want a class system, but I want the specialisation system as well - for instance, what if I want to allow my player to be able to play as a wizard, and then specialisation into different schools of magic? In this scenario, I would set up the overarching `Skill` to be called 'Wizard', and then each `SkillSpec` to be the field of study that the wizard has specialised into:
+
+![](https://i.imgur.com/sKQkpje.png)
