@@ -9,21 +9,22 @@ An **Aura** is an effect that can be applied to player and non-player characters
 
 `AuraEffectType` **AuraEffectType** - *options*: None, Skill, Stat - whether the aura affects a skill, stat or neither
 
-`int **AuraValue** - how much a skill or stat is modified by, or used to indicate how much damage the aura should do.
+`int` **AuraValue** - how much a skill or stat is modified by, or used to indicate how much damage the aura should do.
 
-float **AuraDuration** - only usable with the 'Has_Duration' flag.
+`float` **AuraDuration** - only usable with the 'Has_Duration' flag.
 
-float **AuraInterval ** - only usable with the 'Has_Interval' flag.
+`float **AuraInterval** - only usable with the 'Has_Interval' flag.
 
-float **AuraChance ** - value from 0 to 1 inclusive. Only usable with the 'Has_Chance' flag.
+`float` **AuraChance ** - value from 0 to 1 inclusive. Only usable with the 'Has_Chance' flag.
 
-string **AuraEffectName ** - if AuraEffectType is equal to .Skill or .Stat, this property defines the name of the skill to be affected. Case Sensitive.
+`string` **AuraEffectName ** - if AuraEffectType is equal to .Skill or .Stat, this property defines the name of the skill to be affected. Case Sensitive.
 
-Texture2D **AuraIcon**
+`Texture2D` **AuraIcon**
 
-List<AuraFlag> **AuraFlags** - a list of Aura Flags that have been added to this aura, which you can use to control how they are used.
+`List<AuraFlag>` **AuraFlags** - a list of Aura Flags that have been added to this aura, which you can use to control how they are used.
 
-### Methods
+### Implementation
+Use .GetIcon() to get the aura icon in your own code.
 
 ### Aura Flags
 `public enum AuraFlag {
