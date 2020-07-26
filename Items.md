@@ -45,6 +45,7 @@ Many types of **items** exist in RPGs, often with complex behaviour and many att
 * `Equipment` - a very important flag. If you want this item to be equipped by NPCs, then you **must** give this item the Equipment flag.
 * `Stackable` - allows the item to be stacked according to the `ItemMaxStack` value.
 * `Consumable` - for things like food, potions and water.
-* `No_Trade` - signals that this item cannot be traded, and therefore has no value.
+* `No_Trade` - this item cannot be traded, and therefore has no value.
+* `No_Destroy` - this item cannot be destroyed.
 * `Has_Expiration` - for items that expire.
 * `LENGTH` - must always be at the end of the Item Flags enum.
