@@ -1,1 +1,6 @@
-Welcome to the FrontierDataEditor wiki!
+The **Frontier RPG Editors** are a series of Unity Editor windows designed to make the process of creating complex game data structures much more user-friendly. The editors interact with JDatabases, which derive from Unity's Scriptable Object class, and serialise the data in .json files. At runtime, these JDatabases can be create and the .json files deserialised to populate them. 
+
+The editors, as the name suggests, are designed with RPGs in mind, but in reality they can be extended to almost any type of game with the correct implementation on your behalf. The editors offer a complete customisation over the most common elements of any RPG: skills, spells, items, quests, factions and NPCs, among other behind-the-scenes things such as spell effects, attributes and item slots. With just a few clicks of a button, you can skip out on the tedium of setting up your own databases and get straight into the implementation.
+
+***
+[Getting Started](https://github.com/FrontierDev/FrontierDataEditor/wiki/Getting%20Started/)
