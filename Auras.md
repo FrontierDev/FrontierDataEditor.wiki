@@ -23,12 +23,9 @@ An **Aura** is an effect that can be applied to player and non-player characters
 
 `string` **AuraEffectName** - if AuraEffectType is equal to .Skill or .Stat, this property defines the name of the skill to be affected. Case Sensitive.
 
-`Texture2D` **AuraIcon** - must be from a `.png` file
+`Texture2D` **AuraIcon** - must be from a `.png` file. Use `.GetIcon();` to get this icon.
 
 `List<AuraFlag>` **AuraFlags** - a list of Aura Flags that have been added to this aura, which you can use to control how they are used.
-
-### Methods
-Use .GetIcon() to get the aura icon in your own code.
 
 ### Aura Flags
 `public enum AuraFlag {
