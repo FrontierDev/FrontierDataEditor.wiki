@@ -2,19 +2,33 @@ Many types of **items** exist in RPGs, often with complex behaviour and many att
 
 ### Properties
 `string` **ItemName**
+
 `int` **ItemID**
+
 `string` **ItemShortDesc** - a short description of the item.
+
 `string` **ItemLongDesc** - a longer description of the item, if necessary. 
+
 `string` **ItemCategory** - a custom category that this item belongs to.
+
 `float` **ItemWeight** - the weight of this item, nominally in kg.
+
 `float` **ItemValue** - the base value of this item (no units). Not available when the `No_Trade` flag is selected.
+
 `int` **ItemQuality** - the integer quality of this item. How you interpret these values is up to you.
+
 `int` **ItemMaxStack** - how many of these items can be stacked together in the inventory (optional). Requires the `Stackable` flag.
+
 `Texture2D` **ItemIcon** - must be a `.png` file. Obtain using `.GetIcon();`.
+
 `List<ItemFlag>` **ItemFlags** - a list of flags assigned to the item to control it's behaviour in your code.
+
 `List<int>` **ItemPerks** - a list of perks required by the player in order for this item to be used.
+
 `List<int>` **ItemAuras** - a list of auras that this item applies to the player when it is used or equipped.
+
 `List<int>` **ItemSlots** - a list of slots that this item can be equipped in. e.g., a helmet will only have 1 slot, whereas you may want a ring to be equipped in one of 2 slots (left hand vs. right hand)
+
 `Dictionary<int, float>` **ItemStats** - a list of stats that this item modifies when it is equipped. `key` = (int) ID no. of the stat to be modified, `value` = (float) amount to modify the stat by.
 
 ### (enum) Item Flags
