@@ -24,3 +24,7 @@
 > [**Spells**](https://github.com/FrontierDev/FrontierDataEditor/wiki/Spells)
 
 > [**Stats**](https://github.com/FrontierDev/FrontierDataEditor/wiki/Stats)
+
+### [**Version Log**](https://github.com/FrontierDev/FrontierDataEditor/wiki/changes)
+
+### [**Development Status**](https://github.com/FrontierDev/FrontierDataEditor/wiki/upcoming)
