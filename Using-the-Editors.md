@@ -2,10 +2,17 @@ There are countless ways you can make any type of game. The purpose of the Front
 
 The purpose of this implementation guide is to explain my logic and reasoning behind that data structures in the plugin, which I first built in order to suit my own needs and then later refactored for the purpose of extensibility and general purpose usage. I will attempt to describe some of the ways that you can use the plugin's databases and editors to achieve some common features of (primarily) RPGs, as well as how they might be useful in other genres of games. I will do so in a chronological fashion.
 
+**Contents**
+> * [Initialisation](https://github.com/FrontierDev/FrontierDataEditor/wiki/Getting-started)
+> * [Slots and Stats](https://github.com/FrontierDev/FrontierDataEditor/wiki/Using-the-Editors/_edit#behind-the-scenes-slots-and-stats)
+> * [Skills](https://github.com/FrontierDev/FrontierDataEditor/wiki/Using-the-Editors/_edit#implementing-skills)
+
 ### Initialisation
 See [Getting Started](https://github.com/FrontierDev/FrontierDataEditor/wiki/Getting-Started)
 
-### Behind the Scenes: Slots and Stats
+***
+
+### Implementing Slots and Stats
 [Item Slots](https://github.com/FrontierDev/FrontierDataEditor/wiki/Item-Slots) and [Stats](https://github.com/FrontierDev/FrontierDataEditor/wiki/Stats) are what they are. They are slots that items can be placed in and they are stats (*alt.* attributes, ability scores, etc.) that define a character's power, and which general increase as the game progresses. The first thing you will want to do is to set these up. As a general rule of thumb, it is always best to avoid taking things away after you have added them. 
 
 In this example, I begin by creating six primary stats in the Stat Editor: constitution, dexterity, strength, intelligence, wisdom and charisma. I ensure that each stat can take a value from 0 to `int.MaxValue`. I then ascribe it two 'Flags': the `Item` flag will allow me to add this Stat to any item in the game (it will not show up as an option in the Item Editor if I do not add this flag). The second flag, `Primary`, will be used in the player's profile window later.
@@ -15,6 +22,8 @@ In this example, I begin by creating six primary stats in the Stat Editor: const
 Next, I head to the Item Slot Editor. Here, I create a total of 8 item slots to begin work on. 5 of them are given the category `Armour`, 2 of them are given the category `Weapon`, and 1 is given the category `Accessory`. These are the item slots that all players and NPCs in the game will have access to, and are now automatically included in all NPCs I make in the future.
 
 ![](https://i.imgur.com/Ig8XMJl.png)
+
+***
 
 ### Implementing Skills
 Now comes an important choice: how do I want skills to function in my game? In this plugin, each `Skill` has a list of `SkillSpecs` (short for 'Skill Specialisations'). Take the example of a skill that describes how well your character uses weapons, and let's call it 'Weapon Mastery'; it should be expected that the more the character uses, e.g., a mace, the better they become at using maces, but their proficiency with swords will be lesser. The Weapon Mastery skill, therefore, will have at least two specialisations: 'Swords' and 'Maces'.
