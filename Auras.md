@@ -1,4 +1,8 @@
-An **Aura** is an effect that can be applied to player and non-player characters, falling into two categories: 'buffs' (beneficial auras) and 'debuffs' (harmful auras).
+An **Aura** is an effect that can be applied to player and non-player characters, falling into two categories: 'buffs' (beneficial auras) and 'debuffs' (harmful auras). They are used in the following:
+
+* **Items** for on-use, on-equip and on-hit effects.
+* **Item Sets** for set bonuses (equipping related items for additional bonuses).
+* **
 
 ### Properties
 `string` **AuraName**
@@ -23,7 +27,7 @@ An **Aura** is an effect that can be applied to player and non-player characters
 
 `List<AuraFlag>` **AuraFlags** - a list of Aura Flags that have been added to this aura, which you can use to control how they are used.
 
-### Implementation
+### Methods
 Use .GetIcon() to get the aura icon in your own code.
 
 ### Aura Flags
