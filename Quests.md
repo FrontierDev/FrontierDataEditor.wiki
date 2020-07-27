@@ -1,4 +1,4 @@
-**Quests** are completed by adventuring players for (sometimes) lucrative rewards. In some games, they consist of just one stage and one objective, whilst in others they may be much longer, with branching objectives and sub-stories to complete. This editor gives the option of both.
+**Quests** are completed by adventuring players for (sometimes) lucrative rewards. In some games, they consist of just one stage and one objective, whilst in others they may be much longer, with branching objectives and sub-stories to complete. This editor gives the option of both. Information on an quest added to the quest database can be obtained at runtime using the `public Quest Quest(int questID)` method in `QuestDatabase`.
 
 ### Properties
 `string` **QuestName**
