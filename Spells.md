@@ -1,4 +1,4 @@
-**Spells** should need no introduction. Here, you can define the effects, cast times, costs and various other properties of a spell available to both players and NPCs.
+**Spells** should need no introduction. Here, you can define the effects, cast times, costs and various other properties of a spell available to both players and NPCs. Information on an spell added to the spell database can be obtained at runtime using the `public Spell Spell(int spellID)` method in `SpellDatabase`.
 
 ### Properties
 `string` **SpellName**
