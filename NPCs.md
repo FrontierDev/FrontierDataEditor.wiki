@@ -1,4 +1,4 @@
-Most RPGs contain a large number of **Non-Player Characters** (NPCs), each with their own attributes, inventories and dialog options. The NPC database allows these properties of an NPC to be set.
+Most RPGs contain a large number of **Non-Player Characters** (NPCs), each with their own attributes, inventories and dialog options. The NPC database allows these properties of an NPC to be set. Information on an NPC added to the NPC database can be obtained at runtime using the `public NPC NPC(int npcID)` method in `NPCDatabase`.
 
 ### Properties
 `string` **NpcName**
