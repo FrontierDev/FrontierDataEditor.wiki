@@ -1,4 +1,4 @@
-Sometimes called attributes, a **stat** is a value that is modified in-game. It can range from anything from maximum health to attack speed to how quickly the player's energy regenerates. They are applied to both PCs and NPCs.
+Sometimes called attributes, a **stat** is a value that is modified in-game. It can range from anything from maximum health to attack speed to how quickly the player's energy regenerates. They are applied to both PCs and NPCs. Information on an stat added to the stat database can be obtained at runtime using the `public Stat Stat(int statID)` method in `StatDatabase`.
 
 ### Properties
 `string` **StatName **
