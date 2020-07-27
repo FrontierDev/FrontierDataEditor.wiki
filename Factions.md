@@ -1,4 +1,4 @@
-A **faction** is a group of NPCs that behave in a set way towards the player character and towards other NPCs. Factions can range between anything from large kingdoms and coalitions down to small groups, or be as generic enough to cover hostile wildlife.
+A **faction** is a group of NPCs that behave in a set way towards the player character and towards other NPCs. Factions can range between anything from large kingdoms and coalitions down to small groups, or be as generic enough to cover hostile wildlife. Information on an faction added to the faction database can be obtained at runtime using the `public Faction Faction(int factionID)` method in `FactionDatabase`.
 
 ### Properties
 `string` **FactionName**
