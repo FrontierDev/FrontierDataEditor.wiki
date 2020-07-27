@@ -1,4 +1,4 @@
-Many types of **items** exist in RPGs, often with complex behaviour and many attributes that define them. This enables those attributes and behaviours to be easily modified and referenced in your implementation, including a complete list of requirements that the player needs in order to be able to equip and use them.
+Many types of **items** exist in RPGs, often with complex behaviour and many attributes that define them. This enables those attributes and behaviours to be easily modified and referenced in your implementation, including a complete list of requirements that the player needs in order to be able to equip and use them. Information on an item added to the item database can be obtained at runtime using the `public Item Item(int itemID)` method in `ItemDatabase`.
 
 ### Properties
 `string` **ItemName**
