@@ -49,6 +49,8 @@ This process can be repeated for more auras, more perks, and spells as well. In 
 
 ![](https://i.imgur.com/sKQkpje.png)
 
+What if you want your player to gain points in various stats each time they level up, though? It would be tedious and time-consuming to make potentially hundreds of perks, each with different unlock levels, only to add small numbers to various stats. In this scenario, I would make my own code to increase certain stats when the character levels up, rather than using perks (which you may still want to use to control the unlocking of spells and abilities).
+
 ### Adding Spells
 Now that some skills have been set up, it's time to add a few spells. For the sake of this part of the guide, I will be adding spells to the DND-type skill system from the previous section. First, I make an Aura that increases the character's Intelligence by +1 and add it to a Perk entitled 'Wizard I', which will contain the first spell unlocks for the Wizard class I made earlier. This perk will also contain a basic spell, Magic Missile, which I construct in the editor by giving it two effects:
 
