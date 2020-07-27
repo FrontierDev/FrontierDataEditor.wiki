@@ -1,8 +1,4 @@
-An **Aura** is an effect that can be applied to player and non-player characters, falling into two categories: 'buffs' (beneficial auras) and 'debuffs' (harmful auras). They are used in the following:
-
-* **Items** for on-use, on-equip and on-hit effects.
-* **Item Sets** for set bonuses (equipping related items for additional bonuses).
-* **
+An **Aura** is an effect that can be applied to player and non-player characters, falling into two categories: 'buffs' (beneficial auras) and 'debuffs' (harmful auras). Information on an aura added to the aura database can be obtained at runtime using the `public Aura Aura(int auraID)` method in `AuraDatabase`.
 
 ### Properties
 `string` **AuraName**
