@@ -7,6 +7,8 @@ Loading the databases into your game is as simple as creating a static instance 
 
 ![](https://i.imgur.com/csDfut5.png)
 
+*As of 28 July 2020, a basic database loader can be added by clicking on `Create Loader` under `Window/Frontier Data Editors`.*
+
 ***
 
 ### Using Databases
