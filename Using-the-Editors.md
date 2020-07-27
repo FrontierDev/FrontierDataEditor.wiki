@@ -6,6 +6,7 @@ The purpose of this implementation guide is to explain my logic and reasoning be
 > * [Initialisation](https://github.com/FrontierDev/FrontierDataEditor/wiki/Getting-started)
 > * [Slots and Stats](https://github.com/FrontierDev/FrontierDataEditor/wiki/Using-the-Editors/#behind-the-scenes-slots-and-stats)
 > * [Skills](https://github.com/FrontierDev/FrontierDataEditor/wiki/Using-the-Editors/#implementing-skills)
+> * [Spells](https://github.com/FrontierDev/FrontierDataEditor/wiki/Using-the-Editors/#adding-skills)
 
 ### Initialisation
 See [Getting Started](https://github.com/FrontierDev/FrontierDataEditor/wiki/Getting-Started)
@@ -47,3 +48,22 @@ Back in the Perks window, the new Aura that I have created now appeared. I add i
 This process can be repeated for more auras, more perks, and spells as well. In this way, I can construct any skill system I want; for instance, I could have chosen some system between the two I have shown here. Suppose that I want a class system, but I want the specialisation system as well - for instance, what if I want to allow my player to be able to play as a wizard, and then specialisation into different schools of magic? In this scenario, I would set up the overarching `Skill` to be called 'Wizard', and then each `SkillSpec` to be the field of study that the wizard has specialised into:
 
 ![](https://i.imgur.com/sKQkpje.png)
+
+### Adding Spells
+Now that some skills have been set up, it's time to add a few spells. For the sake of this part of the guide, I will be adding spells to the DND-type skill system from the previous section. First, I make an Aura that increases the character's Intelligence by +1 and add it to a Perk entitled 'Wizard I', which will contain the first spell unlocks for the Wizard class I made earlier. This perk will also contain a basic spell, Magic Missile, which I construct in the editor by giving it two effects:
+
+![](https://i.imgur.com/0YzOsIv.png) 
+
+The first effect has the `Dice` flag, which my damage-calculating code will use to get the values of `effectValue` and `effectMiscA` for this effect. `effectValue` will give me the number of sides on the dice to be rolled (i.e., the range of integers to select from at random) and `effectMiscA` will tell me how many times to roll the dice. The second effect has the `Damage` flag, which my implementation will use to get the `effectValue` property and add it to the outcome. Alternatively, however, I could include the base damage of the spell into the first effect using `effectMiscB`:
+
+![](https://i.imgur.com/7pQkc3R.png)
+
+in which case, my damage-calculating code in-game would look something like `((int)effectMiscA * Random.Range(effectValue) + (int)effectMiscB)`, remembering to down-cast the `effectMiscA` and `effectMiscB` values.
+
+I switch to the 'Costs' tab and choose what the spell will cost. For this purpose, I went back to the Stat editor and added a new stat called 'Mana', which will represent the player's capacity for casting spells. I decided Magic Missile will cost 50 points of Mana to cast, and for good measure I also made it cost 1x Iron Helmet (for 'reasons').
+
+![](https://i.imgur.com/A1QxKiK.png)
+
+Finally, I add the spell to the Wizard I perk, and add the Wizard I perk to the Wizard Specialisation I made earlier. Now my player's will gain +1 Intelligence and unlock Magic Missile at level 2!
+
+![](https://i.imgur.com/bX4JfDw.png)
