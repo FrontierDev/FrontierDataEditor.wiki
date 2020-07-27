@@ -1,4 +1,4 @@
-**Skills** contain a list of Specialisations (or 'sub-skills'), which themselves have a list of perks. Skills can be implemented in various ways, from the player having only one skill (their RPG class) to having multiple skills (their trade skills /professions).
+**Skills** contain a list of Specialisations (or 'sub-skills'), which themselves have a list of perks. Skills can be implemented in various ways, from the player having only one skill (their RPG class) to having multiple skills (their trade skills /professions). Information on an skill added to the skill database can be obtained at runtime using the `public Skill Skill(int skillID)` method in `SkillDatabase`.
 
 ### Properties
 `string` **SkillName**
